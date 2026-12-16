@@ -1,0 +1,7 @@
+{
+  "appId": "app.accountable.net",
+  "appName": "Accountable Net",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}

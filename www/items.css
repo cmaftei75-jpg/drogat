@@ -1,0 +1,99 @@
+.invoice-line{margin:12px 0;padding:1px 14px 10px;border:1px solid var(--border);border-radius:12px;background:#fcfbfd}.invoice-line .field{margin:12px 0}.invoice-line .two-col .field{margin-top:0}.invoice-line .text-button{font-size:10px}
+.extraction-check{border:1px solid #ecdab6;background:#fff9ee;color:#897344}.extraction-check>div{min-width:0;width:100%}.extraction-check p{margin:9px 0;font-size:11px}.extraction-totals{display:grid;grid-template-columns:1fr auto;gap:8px 14px;padding:12px 0;border-block:1px solid #eee0c6;font-size:11px}.extraction-totals strong{font-variant-numeric:tabular-nums;white-space:nowrap}.extraction-check .secondary{font-size:11px;line-height:1.6;white-space:normal;text-align:center}.extraction-check .text-button{margin-top:8px}
+
+/* Revenue invoice review — one paper, with individual editable positions. */
+.modal.revenue-review{--accent:#3e861b;--pale:#f0f7eb;--ink:#172712;color:#222522;background:#fff}
+.modal.full.revenue-review>.modal-head{background:#a6e27b;color:#172712;border:0;border-radius:0 0 17px 17px;min-height:74px}
+.revenue-review .modal-head h2{font-size:16px;font-weight:800;letter-spacing:-.35px}
+.revenue-review .modal-body{padding:18px 18px 0;scroll-padding-bottom:100px}
+.revenue-review .review-tools{margin:0 2px 12px;min-height:20px}
+.revenue-review .review-tools .eyebrow{font-size:9px;letter-spacing:.5px}
+.revenue-review .ai-notice{margin:0 2px 14px;padding:0;background:none;font-size:10px;color:#6f786b}
+.revenue-review .ai-notice span{display:inline;margin-left:5px;font-size:9px}
+.revenue-review .invoice-print{display:none}
+.revenue-paper{border:1px solid #efefec;border-radius:7px;background:white;overflow:hidden}
+.revenue-detail-row{display:flex;align-items:flex-start;gap:14px;padding:15px 19px;border-bottom:1px solid #f0f0ed;min-width:0}
+.revenue-detail-row>svg{margin-top:3px;color:#343831;stroke-width:1.7}
+.revenue-review .revenue-paper .field{margin:0;gap:4px;flex:1;min-width:0;font-size:13px}
+.revenue-review .revenue-paper .field>span:first-child{color:#3e423d;font-weight:400}
+.revenue-review .revenue-detail-row>.field>input{border:0;border-radius:3px;padding:1px 0;background:transparent;width:100%;font-size:14px;font-weight:550;color:#242824;line-height:1.5}
+.revenue-review .revenue-detail-row>.field>input:focus{box-shadow:0 1px 0 #76ac54}
+.revenue-dates{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid #f0f0ed}
+.revenue-dates>.revenue-detail-row{padding-right:8px;border:0;border-right:1px solid #f0f0ed;gap:14px}
+.revenue-review .revenue-dates>.field{padding:15px 12px}
+.revenue-review .revenue-dates>.field>input{border:0;border-radius:3px;padding:1px 0;background:transparent;width:100%;font-size:14px;font-weight:550;line-height:1.5}
+.revenue-items-section{border:0;padding-bottom:0}
+.revenue-items-content{flex:1;min-width:0}
+.revenue-section-label{font-size:13px;color:#3e423d;margin:2px 0 1px}
+.revenue-item{padding:13px 0;border-bottom:1px solid #f0f0ed}
+.revenue-item-summary{display:flex;align-items:flex-start;gap:10px}
+.revenue-item-description{flex:1;min-width:0;font-size:14px;line-height:1.5;white-space:pre-line;overflow-wrap:anywhere}
+.revenue-item-description small{display:block;font-size:11px;color:#92958e;line-height:1.4;margin-top:5px}
+.revenue-item-amount{display:flex;flex-direction:column;align-items:flex-end;gap:6px;white-space:nowrap;font-size:14px;line-height:1.5;font-variant-numeric:tabular-nums}
+.revenue-item-amount small{font-size:11px;color:#969991;line-height:1.5}
+.revenue-edit{display:grid;place-items:center;background:#f8f9f6;border-radius:4px;color:#8d9387;width:28px;height:29px;flex-shrink:0;padding:0;margin-right:-4px}
+.revenue-edit:hover{background:#eef5e7;color:#3e861b}
+.revenue-item-editor{margin-top:14px;background:#f7faf4;border-radius:6px;padding:12px}
+.revenue-review .revenue-item-editor .field{margin-bottom:12px}
+.revenue-review .revenue-item-editor .field input,.revenue-review .revenue-item-editor .field textarea,.revenue-review .revenue-item-editor .field select{width:100%;font-size:13px;padding:9px}
+.revenue-done{float:right}
+.revenue-invoice-totals{padding:9px 36px 0 0}
+.revenue-invoice-totals>div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;font-size:13px;font-variant-numeric:tabular-nums}
+.revenue-invoice-totals strong{font-weight:650;white-space:nowrap}
+.revenue-invoice-totals .revenue-amount-due{padding-top:12px;padding-bottom:15px}
+.revenue-review .revenue-add-item{font-size:11px;padding:14px 19px;color:#697960}
+.revenue-review .totals-box{display:none}
+.revenue-review .accordion{margin:0 2px;border-color:#efefec}
+.revenue-review .accordion>summary{font-size:12px;padding:17px 0;color:#333a2f}
+.revenue-review .sticky-save{position:sticky;bottom:0;margin:12px -18px 0;padding:17px 18px max(17px,env(safe-area-inset-bottom));background:#fff;z-index:3;border-top:1px solid #f3f3ef}
+.revenue-review .sticky-save>.primary{background:#3e861b;color:#fff;border-radius:11px;min-height:49px;font-size:14px;font-weight:550;width:100%}
+.revenue-review .sticky-save .delete-button{padding-bottom:0}
+@media(max-width:420px){.revenue-detail-row{padding-left:14px;padding-right:14px;gap:11px}.revenue-dates>.revenue-detail-row{gap:10px}.revenue-review .modal-body{padding-left:14px;padding-right:14px}.revenue-review .sticky-save{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}.revenue-item-summary{gap:7px}.revenue-item-description,.revenue-item-amount{font-size:13px}.revenue-item-amount small{font-size:10px}.revenue-edit{width:24px}.revenue-invoice-totals{padding-right:28px}.revenue-review .revenue-detail-row>.field>input,.revenue-review .revenue-dates>.field>input{font-size:13px}}
+
+/* Compact invoice layout: preserve the full text in the inline details/editor. */
+.modal.full.revenue-review>.modal-head{min-height:49px;padding:9px 12px;border-radius:0 0 11px 11px}
+.revenue-review .modal-head h2{font-size:13px;color:#111;font-weight:800}
+.revenue-review .modal-body{padding:10px 10px 0;scroll-padding-bottom:58px}
+.revenue-review .review-tools{margin-bottom:5px;min-height:16px}
+.revenue-review .ai-notice{margin-bottom:7px;font-size:9px;color:#4c5149}
+.revenue-review .ai-notice span{font-size:8px}
+.revenue-detail-row{padding:8px 10px;gap:8px}
+.revenue-detail-row>svg{width:16px;height:16px;margin-top:1px;color:#171a15;stroke-width:1.9}
+.revenue-review .revenue-paper .field{gap:2px;font-size:10px;color:#111}
+.revenue-review .revenue-paper .field>span:first-child{font-size:10px;color:#242923;font-weight:550}
+.revenue-review .revenue-detail-row>.field>input,.revenue-review .revenue-dates>.field>input{font-size:11px;font-weight:650;line-height:1.35;color:#111}
+.revenue-dates>.revenue-detail-row{gap:8px}
+.revenue-review .revenue-dates>.field{padding:8px 10px}
+.revenue-section-label{font-size:10px;color:#181b16;font-weight:600;margin:1px 0}
+.revenue-item{padding:8px 0}
+.revenue-item-summary{gap:7px}
+.revenue-item-description{font-size:10.5px;line-height:1.4;font-weight:600;color:#10130e}
+.revenue-item-description small{font-size:8px;margin-top:3px;color:#52594e;font-weight:450;line-height:1.25}
+.revenue-item-amount{font-size:11px;line-height:1.35;gap:4px;color:#111;font-weight:650}
+.revenue-item-amount small{font-size:8.5px;font-weight:500;color:#4d5549;line-height:1.35}
+.revenue-edit{width:25px;height:25px;margin-right:-2px;color:#4a5344;background:#f6f8f3}
+.revenue-edit svg{width:13px;height:13px}
+.revenue-trip-details{font-size:9px;line-height:1.45;font-weight:500;color:#313a2a;margin-top:3px}
+.revenue-trip-details summary{cursor:pointer;font-size:8px;font-weight:550;color:#526348;list-style:none;text-decoration:underline;text-decoration-color:#c8d0c2;text-underline-offset:2px}
+.revenue-trip-details[open]>span{display:block;padding-top:4px}
+.revenue-invoice-totals{padding:5px 30px 0 0}
+.revenue-invoice-totals>div{font-size:10.5px;padding:4px 0;color:#111;font-weight:550}
+.revenue-invoice-totals strong{font-weight:700}
+.revenue-invoice-totals .revenue-amount-due{padding:7px 0 8px}
+.revenue-review .revenue-add-item{padding:8px 10px;font-size:9px;color:#33442c;font-weight:550}
+.revenue-review .revenue-add-item svg{width:12px;height:12px}
+.revenue-review .accordion>summary{font-size:10px;padding:10px 0;color:#1f271b;font-weight:600}
+.revenue-review .sticky-save{margin:7px -10px 0;padding:8px 10px max(8px,env(safe-area-inset-bottom))}
+.revenue-review .sticky-save>.primary{min-height:36px;padding:8px 12px;border-radius:8px;font-size:12px;font-weight:600}
+.revenue-review .delete-button{padding:10px 0 8px;font-size:10px}
+/* Contextual notices are in-app, not device push notifications. */
+.ledger-notice{touch-action:pan-x;user-select:none;will-change:transform,opacity;position:fixed;z-index:65;top:max(14px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:min(440px,calc(100% - 28px));display:flex;align-items:flex-start;gap:9px;padding:12px 10px 10px 12px;background:#fff;border:1px solid #e3e8dd;border-radius:12px;box-shadow:0 5px 24px #22331920;color:#293520}
+.ledger-notice>svg{color:#8c60c6;background:#f6f0fe;border-radius:50%;padding:3px;box-sizing:content-box}
+.ledger-notice-text{padding:0;min-width:0;flex:1;text-align:left;line-height:1.5}
+.ledger-notice-text strong{display:block;font-size:11px;color:#263420;margin-bottom:3px}
+.ledger-notice-text>span{display:block;font-size:12px;color:#495243;font-weight:450}
+.ledger-notice-text>small{display:flex;align-items:center;font-size:9px;color:#747e6c;margin-top:4px}
+.ledger-notice-close{padding:2px;color:#899082;flex-shrink:0}
+.ledger-notice-details h3{font-size:17px}
+.ledger-notice-details p{font-size:13px;line-height:1.8;color:#5b6355;margin:14px 0}
+.ledger-notice-details .primary{width:100%;margin-top:5px}

@@ -1,0 +1,218 @@
+[
+[
+"Angebot",
+"Quote",
+"Ofertă",
+"Angebot"
+],
+[
+"Stornorechnung",
+"Cancellation invoice",
+"Factură de stornare",
+"Stornorechnung"
+],
+[
+"Rechnung",
+"Invoice",
+"Factură",
+"Rechnung"
+],
+[
+"Rechnungsdatum",
+"Invoice date",
+"Data facturii",
+"Rechnungsdatum"
+],
+[
+"Fällig am",
+"Due on",
+"Scadentă la",
+"Fällig am"
+],
+[
+"Leistungsdatum",
+"Service date",
+"Data prestării",
+"Leistungsdatum"
+],
+[
+"Leistung",
+"Service",
+"Serviciu",
+"Leistung"
+],
+[
+"Brutto",
+"Gross",
+"Brut",
+"Brutto"
+],
+[
+"Netto",
+"Net",
+"Net",
+"Netto"
+],
+[
+"Umsatzsteuer",
+"VAT",
+"TVA",
+"Umsatzsteuer"
+],
+[
+"Gesamtbetrag",
+"Total amount",
+"Total de plată",
+"Gesamtbetrag"
+],
+[
+"Service",
+"Service",
+"Serviciu",
+"Leistung"
+],
+[
+"Business name not provided",
+"Business name not provided",
+"Denumirea firmei nu este completată",
+"Firmenname nicht angegeben"
+],
+[
+"USt-IdNr.",
+"VAT ID",
+"Cod TVA",
+"USt-IdNr."
+],
+[
+"Please verify mandatory invoice details before issuing. This is a printable document, not a structured XRechnung / ZUGFeRD e-invoice.",
+"Please verify the mandatory invoice details before issuing. This is a printable document, not a structured XRechnung / ZUGFeRD e-invoice.",
+"Verifică elementele obligatorii ale facturii înainte de emitere. Acesta este un document imprimabil, nu o factură electronică structurată XRechnung / ZUGFeRD.",
+"Bitte prüfe die Pflichtangaben der Rechnung vor dem Ausstellen. Dies ist ein druckbares Dokument, keine strukturierte E-Rechnung (XRechnung / ZUGFeRD)."
+],
+[
+"annual",
+"annual",
+"anual",
+"Jahr"
+],
+[
+"Annual overview",
+"Annual overview",
+"Prezentare anuală",
+"Jahresübersicht"
+],
+[
+"Kennzahl",
+"Code (Kennzahl)",
+"Cod (Kennzahl)",
+"Kennzahl"
+],
+[
+"Net 19% received sales",
+"Net 19% received sales",
+"Vânzări nete 19% încasate",
+"Netto-Umsätze 19 % (vereinnahmt)"
+],
+[
+"Net 7% received sales",
+"Net 7% received sales",
+"Vânzări nete 7% încasate",
+"Netto-Umsätze 7 % (vereinnahmt)"
+],
+[
+"Input VAT",
+"Input VAT",
+"TVA deductibil",
+"Vorsteuer"
+],
+[
+"Review official form rounding; special cases excluded. No ELSTER submission.",
+"Review official form rounding; special cases excluded. No ELSTER submission.",
+"Verifică rotunjirea oficială a formularului; cazurile speciale sunt excluse. Nu se trimite nimic în ELSTER.",
+"Prüfe die offizielle Rundung des Formulars; Sonderfälle sind ausgenommen. Keine Übermittlung an ELSTER."
+],
+[
+"Type",
+"Type",
+"Tip",
+"Art"
+],
+[
+"revenue",
+"revenue",
+"venit",
+"Einnahme"
+],
+[
+"expense",
+"expense",
+"cheltuială",
+"Ausgabe"
+],
+[
+"paid",
+"paid",
+"plătit",
+"bezahlt"
+],
+[
+"unpaid",
+"unpaid",
+"neplătit",
+"offen"
+],
+[
+"draft",
+"draft",
+"ciornă",
+"Entwurf"
+],
+[
+"clearing",
+"clearing",
+"compensare",
+"Verrechnung"
+],
+[
+"quote",
+"quote",
+"ofertă",
+"Angebot"
+],
+[
+"Status",
+"Status",
+"Stare",
+"Status"
+],
+[
+"Invoice date",
+"Invoice date",
+"Data facturii",
+"Rechnungsdatum"
+],
+[
+"Payment date",
+"Payment date",
+"Data plății",
+"Zahlungsdatum"
+],
+[
+"Gross EUR",
+"Gross EUR",
+"Brut EUR",
+"Brutto EUR"
+],
+[
+"Business use %",
+"Business use %",
+"Utilizare profesională %",
+"Betriebliche Nutzung %"
+],
+[
+"Invoice",
+"Invoice",
+"Factură",
+"Rechnung"
+]
+]

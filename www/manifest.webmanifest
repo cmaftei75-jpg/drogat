@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Accountable",
+  "short_name": "Accountable",
+  "description": "Venituri, cheltuieli, bancă și TVA – cu Claude ca asistent AI.",
+  "lang": "ro",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8f9fb",
+  "theme_color": "#8758e9",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
